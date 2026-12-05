@@ -2,7 +2,9 @@
 
 A water-powered artificial-muscle system that helps a person with upper-limb weakness bend and straighten the elbow, with a motorized shoulder lift. Built as a proof of concept for a wheelchair-mounted **mobile arm support (MAS)**.
 
-**ASU RAS 555 Mechatronics Device Innovation · Fall 2026 · Industry partner: Barrow Neurological Institute**
+**ASU RAS 555 Mechatronics Device Innovation, Fall 2026. Industry partner: Barrow Neurological Institute.**
+
+**Project page:** https://hicaleb808.github.io/mas-hydraulic-elbow/
 
 <p align="center">
   <img src="media/photos/system_on_chair.jpg" width="360" alt="Electronics box, pump, reservoir and pressure sensors mounted on the back of a wheelchair">
