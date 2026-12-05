@@ -7,9 +7,8 @@ A water-powered artificial-muscle system that helps a person with upper-limb wea
 **Project page:** https://hicaleb808.github.io/mas-hydraulic-elbow/
 
 <p align="center">
-  <img src="media/photos/system_on_chair.jpg" width="360" alt="Electronics box, pump, reservoir and pressure sensors mounted on the back of a wheelchair">
-  &nbsp;
-  <img src="media/photos/electronics_box_bench.jpg" width="470" alt="Open electronics box with Arduino Mega, buck converter, relay, valve driver and motor driver, with the e-stop beside it">
+  <img src="media/photos/system_on_wheelchair_rear.jpg" width="49%" alt="Control box, pump, reservoir and pressure sensors mounted on the back of a wheelchair">
+  <img src="media/photos/control_box_closed.jpg" width="49%" alt="Finished 3D-printed control box with power and status LEDs, two arcade buttons, the assist dial and the main switch">
 </p>
 
 > **Status (Dec 2026):** Proof of concept. The hydraulic, electrical and firmware subsystems are built and tested on the bench and on the chair. The muscles were not mounted to the team's mechanical arm before the end of the semester. See [What's next](#whats-next).
@@ -116,10 +115,12 @@ These are written up in full in [docs/engineering-log.md](docs/engineering-log.m
 
 | | |
 |---|---|
-| ![Hydraulic bench test](media/photos/hydraulic_bench_test.jpg) | ![Both muscle branches plumbed](media/photos/pump_reservoir_plumbing.jpg) |
-| Bench hydraulic test: pump feeding the muscle branches | Both muscle branches plumbed on the bench |
-| ![McKibben muscle next to a rule](media/photos/muscle_stroke_measurement.jpg) | ![Bench bring-up of the power and safety chain](media/photos/early_breadboard_wiring.jpg) |
-| A finished McKibben muscle (relaxed), measured against a rule | Bench bring-up of the power and safety chain: relay, e-stop, buck converter, valve driver |
+| ![Prototype on the wheelchair, side view](media/photos/system_on_wheelchair_side.jpg) | ![Inside the control box](media/photos/control_box_open.jpg) |
+| On the wheelchair: e-stop on the left armrest, control box behind the seat | Inside the control box: Mega, 5 V converter, relay, valve driver, motor driver, battery |
+| ![Both muscles on the bench](media/photos/both_muscles_bench.jpg) | ![Hydraulic bench test](media/photos/hydraulic_bench_test.jpg) |
+| Both muscles plumbed for bench testing, with the shoulder actuator behind | Early hydraulic bench test: pump, tees, check valves and transducers |
+| ![Valve driver bring-up](media/photos/valve_driver_bringup.jpg) | ![First bring-up](media/photos/first_bringup_mat.jpg) |
+| Bringing up the four solenoid valves on the I2C driver | First bring-up: Mega, pressure transducer and e-stop on the bench |
 
 ## Bill of materials (main parts)
 

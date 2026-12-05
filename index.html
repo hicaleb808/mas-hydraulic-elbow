@@ -22,14 +22,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--water);outline-offs
 img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 h1,h2,h3{font-stretch:62%;font-weight:800;line-height:1.02;letter-spacing:-.005em;margin:0}
-h1{font-size:clamp(2.6rem,6.4vw,5.1rem)}
+h1{font-size:clamp(2.5rem,5.6vw,4.4rem)}
 h2{font-size:clamp(1.7rem,3vw,2.3rem)}
 h3{font-size:1.25rem;font-stretch:75%;font-weight:700;line-height:1.2}
 p{margin:0 0 1em;max-width:68ch}
 
 /* hero */
 header.hero{padding:56px 0 28px}
-.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
 .hero .lede{font-size:1.25rem;line-height:1.5;color:var(--ink);margin-top:22px;max-width:44ch}
 .byline{margin-top:22px;color:var(--muted);font-size:.98rem}
 .byline strong{color:var(--ink);font-weight:600}
@@ -98,7 +98,7 @@ td.num{white-space:nowrap}
 .prob div{font-size:.97rem}
 .prob b{display:block;font-stretch:80%;color:var(--muted);font-weight:700;margin-bottom:2px}
 
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .gallery figure{margin:0}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
 .gallery img.drawing{object-fit:contain;background:#fff}
@@ -113,6 +113,7 @@ ul.plain li{margin-bottom:.45em}
 footer{border-top:2px solid var(--rule);padding:36px 0 56px;color:var(--muted);font-size:.95rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
+@media (max-width:1000px){.gallery{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){
   .hero-grid,.side,.cols,.how-list{grid-template-columns:1fr}
   .side{gap:18px}
@@ -139,8 +140,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
         </div>
       </div>
       <figure class="hero-photo">
-        <img src="media/photos/system_on_chair.jpg" alt="Electronics box, pump, reservoir and pressure sensors mounted on the back of a wheelchair" width="647" height="1400">
-        <figcaption>The system mounted on the chair: control box on top, pump and reservoir below.</figcaption>
+        <img src="media/photos/system_on_wheelchair_rear.jpg" alt="Control box, pump, reservoir and pressure sensors mounted on the back of a wheelchair" width="1400" height="875">
+        <figcaption>Mounted on the wheelchair: control box on top, pump, sensors and reservoir below.</figcaption>
       </figure>
     </div>
 
@@ -265,12 +266,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <div class="wrap">
     <h2 style="margin-bottom:22px">The build</h2>
     <div class="gallery">
-      <figure><img src="media/photos/electronics_box_bench.jpg" alt="Open electronics box with the controller, power converter, relay and drivers, beside the e-stop"><figcaption>The control box: controller, 5 V converter, relay, valve and motor drivers.</figcaption></figure>
-      <figure><img src="media/photos/hydraulic_bench_test.jpg" alt="Pump feeding the muscle branches on a bench, over a towel"><figcaption>First bench test of the water circuit.</figcaption></figure>
-      <figure><img src="media/photos/pump_reservoir_plumbing.jpg" alt="Both muscle branches plumbed on the bench"><figcaption>Both muscle branches plumbed and ready to fill.</figcaption></figure>
-      <figure><img src="media/photos/muscle_stroke_measurement.jpg" alt="A McKibben muscle lying next to a ruler"><figcaption>A finished muscle at rest, measured before pressure tests.</figcaption></figure>
-      <figure><img src="media/photos/early_breadboard_wiring.jpg" alt="Relay, e-stop, power converter and valve driver wired on a desk"><figcaption>Bringing up the power and safety chain one part at a time.</figcaption></figure>
-      <figure><img class="drawing" src="hardware/enclosure/box_layout_revC.png" alt="Drawing of the electronics box layout with part positions and cable exits"><figcaption>Enclosure layout, planned before printing.</figcaption></figure>
+      <figure><img src="media/photos/system_on_wheelchair_side.jpg" alt="Wheelchair with the e-stop on the left armrest and the control box behind the seat" loading="lazy"><figcaption>On the chair: e-stop on the left armrest, control box behind the seat.</figcaption></figure><figure><img src="media/photos/control_box_closed.jpg" alt="Closed control box with green and red LEDs, two white arcade buttons, a black dial and a toggle switch" loading="lazy"><figcaption>The finished control box: status lights, shoulder buttons, assist dial, main switch.</figcaption></figure><figure><img src="media/photos/control_box_open.jpg" alt="Open control box showing the battery, relay, controller and drivers" loading="lazy"><figcaption>Inside: controller, 5 V converter, relay, valve and motor drivers, battery.</figcaption></figure><figure><img src="media/photos/both_muscles_bench.jpg" alt="Two black McKibben muscles next to a ruler on a towel, plumbed to the pump" loading="lazy"><figcaption>Both muscles plumbed for testing, shoulder actuator behind them.</figcaption></figure><figure><img src="media/photos/hydraulic_bench_test.jpg" alt="Pump, tubing, tees and a muscle on a towel" loading="lazy"><figcaption>Early water-circuit test with one muscle.</figcaption></figure><figure><img src="media/photos/valve_driver_bringup.jpg" alt="Four white solenoid valves wired to the driver on a desk" loading="lazy"><figcaption>Bringing up the four valves on the I2C driver.</figcaption></figure><figure><img src="media/photos/first_bringup_mat.jpg" alt="Controller, breadboard, pressure transducer and e-stop on a blue work mat" loading="lazy"><figcaption>First bring-up: controller, one sensor and the e-stop.</figcaption></figure><figure><img class="drawing" src="hardware/enclosure/box_layout_revC.png" alt="Drawing of the electronics box layout with part positions and cable exits"><figcaption>Enclosure layout, planned before printing.</figcaption></figure>
     </div>
   </div>
 </section>
