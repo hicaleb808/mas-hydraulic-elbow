@@ -77,12 +77,16 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;back
 th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #E1E6EA;vertical-align:top}
 th{font-stretch:85%;font-weight:700;font-size:.95rem;background:#F4F6F8}
 tr:last-child td{border-bottom:0}
-td.num{white-space:nowrap}
+@media (min-width:521px){td.num{white-space:nowrap}}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:baseline}
 .note{color:var(--muted);font-size:.95rem;margin-top:14px}
 
 .diagram{background:var(--surface);border-radius:4px;padding:18px;overflow-x:auto}
 .diagram img{width:100%;min-width:560px;height:auto}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.videos figure{margin:0}
+.videos video{width:100%;aspect-ratio:16/9;background:#000;border-radius:4px;display:block}
+.videos figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
 .how-list{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
 .how-list li{max-width:52ch}
 .how-list strong{display:block;font-stretch:80%;font-size:1.08rem}
@@ -115,7 +119,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 @media (max-width:1000px){.gallery{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){
-  .hero-grid,.side,.cols,.how-list{grid-template-columns:1fr}
+  .hero-grid,.side,.cols,.how-list,.videos{grid-template-columns:1fr}
   .side{gap:18px}
   .hero-photo img{max-height:420px}
   .prob{grid-template-columns:1fr;gap:10px}
@@ -135,6 +139,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
         <p class="byline"><strong>Caleb Yuen</strong>, team lead. ASU RAS 555 Mechatronics Device Innovation, Fall 2026, with Barrow Neurological Institute.</p>
         <div class="links">
           <a class="btn primary" href="https://github.com/hicaleb808/mas-hydraulic-elbow">View the code on GitHub</a>
+          <a class="btn" href="#video">Watch the bench test</a>
           <a class="btn" href="docs/engineering-log.html">Read the engineering log</a>
           <a class="btn" href="hardware/schematic/mas_electrical_revF.pdf">Open the schematic (PDF)</a>
         </div>
@@ -162,6 +167,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 </header>
 
 <main>
+<section id="video">
+  <div class="wrap side">
+    <div class="head"><h2>See it run</h2><p>Bench tests with both muscles filling and contracting. No sound.</p></div>
+    <div class="videos">
+      <figure><video controls muted playsinline preload="metadata" poster="media/video/bench_both_muscles.jpg"><source src="media/video/bench_both_muscles.mp4" type="video/mp4"></video>
+        <figcaption>Both muscles on the bench, driven by the pump at the right.</figcaption></figure>
+      <figure><video controls muted playsinline preload="metadata" poster="media/video/muscles_ruler_closeup.jpg"><source src="media/video/muscles_ruler_closeup.mp4" type="video/mp4"></video>
+        <figcaption>Close-up next to a ruler, to show how far each muscle shortens.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="wrap side">
     <div class="head"><h2>What I did</h2></div>

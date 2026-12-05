@@ -40,6 +40,17 @@ The shoulder actuator (3 in stroke) runs end to end in about 7 s with live posit
 
 The full method, more graphs and the raw data are in [docs/test-results.md](docs/test-results.md). You can reproduce the numbers with [data/plot_test_run.py](data/plot_test_run.py).
 
+## See it run
+
+Both muscles filling and contracting on the bench. Click a picture to watch it on the [project page](https://hicaleb808.github.io/mas-hydraulic-elbow/#video).
+
+<p align="center">
+  <a href="https://hicaleb808.github.io/mas-hydraulic-elbow/#video"><img src="media/video/bench_both_muscles.jpg" width="49%" alt="Video still: both muscles on the bench test, with the pump at the right"></a>
+  <a href="https://hicaleb808.github.io/mas-hydraulic-elbow/#video"><img src="media/video/muscles_ruler_closeup.jpg" width="49%" alt="Video still: both muscles next to a ruler"></a>
+</p>
+
+Video files: [bench test](media/video/bench_both_muscles.mp4), [close-up with ruler](media/video/muscles_ruler_closeup.mp4)
+
 ## How it works
 
 ```mermaid
